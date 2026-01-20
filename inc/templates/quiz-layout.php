@@ -16,3 +16,9 @@
         </button>
     </form>
 </div>
+<h3><?php echo Zorb_V2_Polylang::get_text('Забронируйте ваше приключение'); ?></h3>
+<p><?php echo Zorb_V2_Polylang::get_text('SIA ZORB LATVIA, Рег. № 400000000...'); ?></p>
+
+<button id="calc-submit-v2">
+    <?php echo Zorb_V2_Polylang::get_text('Забронировать сейчас'); ?>
+</button>

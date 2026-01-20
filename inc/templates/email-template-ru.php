@@ -1,0 +1,1 @@
+<h2><?php echo Zorb_V2_Polylang::get_text('Спасибо за ваше бронирование!'); ?></h2>
